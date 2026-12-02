@@ -1,0 +1,13 @@
+{
+  "name": "tiktok-guess-team-server",
+  "version": "1.0.0",
+  "description": "WebSocket server for TikTok Live Guess the Team game",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "tiktok-live-connector": "^1.2.3",
+    "ws": "^8.16.0"
+  }
+}
